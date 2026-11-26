@@ -1,0 +1,8 @@
+{
+  "name": "Evil Lands Guide",
+  "description": "Bilingual (EN/TR) Evil Lands RPG compendium covering every major update evolution, max-level Mythical gear, core game systems, Runewords, and all 13 co-op realms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
